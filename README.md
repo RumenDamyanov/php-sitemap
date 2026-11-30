@@ -23,12 +23,12 @@ All implementations share the same API design and features, making it easy to sw
 
 ## 🔗 Recommended Projects
 
-If you find **php-sitemap** useful, you might also be interested in these related projects:
-
-- 🔍 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - Comprehensive SEO toolkit for meta tags, structured data, and search optimization
-- 🤖 **[php-chatbot](https://github.com/RumenDamyanov/php-chatbot)** - Conversational AI and chatbot framework for PHP applications
-- 📰 **[php-feed](https://github.com/RumenDamyanov/php-feed)** - RSS, Atom, and JSON feed generator for content syndication
-- 🌍 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - IP geolocation, geocoding, and geographic data utilities
+- 📅 **[php-calendar](https://github.com/RumenDamyanov/php-calendar)** - RFC 5545 calendar files for Laravel, Symfony, and plain PHP
+- 🤖 **[php-chatbot](https://github.com/RumenDamyanov/php-chatbot)** - AI chat completions for PHP applications
+- 📰 **[php-feed](https://github.com/RumenDamyanov/php-feed)** - RSS and Atom feeds
+- 🌍 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - Cloudflare visitor country, language, and client headers
+- 🔍 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - Meta tags, structured data, and SEO helpers
+- 👤 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - vCard contact files for PHP applications
 
 ---
 
@@ -41,7 +41,7 @@ If you find **php-sitemap** useful, you might also be interested in these relate
 - **High test coverage**: 100% code coverage, CI/CD ready
 - **Easy integration**: Simple API, drop-in for controllers/routes
 - **Extensible**: Adapters for Laravel, Symfony, and more
-- **Quality tools**: PHPStan Level max, PSR-12, comprehensive testing
+- **Quality tools**: PHPStan level 6, PSR-12, comprehensive testing
 - **Input validation**: Built-in URL, priority, and frequency validation
 - **Type-safe configuration**: Fluent configuration with `SitemapConfig` class
 - **Fluent interface**: Method chaining for elegant, readable code
@@ -415,6 +415,9 @@ composer style
 
 # Auto-fix coding standards
 composer style-fix
+
+# Run tests, analysis, and style
+composer quality
 ```
 
 ### Manual Testing

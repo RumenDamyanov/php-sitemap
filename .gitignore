@@ -33,3 +33,8 @@ coverage.xml
 /tests/tmp
 /tests/sitema*.xml
 /tests/sitema*.xml.gz
+/vendor/
+/build/
+.phpunit.cache/
+.phpstan.cache/
+.php-cs-fixer.cache
