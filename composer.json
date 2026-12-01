@@ -36,7 +36,7 @@
         "php": ">=8.3"
     },
     "require-dev": {
-        "orchestra/testbench-core": "^10.16",
+        "orchestra/testbench-core": "^10.16 || ^11.0",
         "pestphp/pest": "^4.0",
         "phpstan/phpstan": "^2.1",
         "phpunit/phpunit": "^12.0",
