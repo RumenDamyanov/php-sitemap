@@ -18,8 +18,9 @@ This is the PHP implementation of our multi-language sitemap library:
 - 🐘 **[php-sitemap](https://github.com/RumenDamyanov/php-sitemap)** - PHP 8.3+ implementation with Laravel & Symfony support (this package)
 - 📘 **[npm-sitemap](https://github.com/RumenDamyanov/npm-sitemap)** - TypeScript/JavaScript implementation for Node.js and frontend frameworks
 - 🔷 **[go-sitemap](https://github.com/RumenDamyanov/go-sitemap)** - Go implementation for high-performance applications
+- 🦀 **[rust-sitemap](https://github.com/RumenDamyanov/rust-sitemap)** - Rust implementation
 
-All implementations share the same API design and features, making it easy to switch between languages or maintain consistency across polyglot projects.
+Each repository documents its own methods.
 
 ## 🔗 Recommended Projects
 
