@@ -15,7 +15,7 @@
 
 This is the PHP implementation of our multi-language sitemap library:
 
-- 🐘 **[php-sitemap](https://github.com/RumenDamyanov/php-sitemap)** - PHP 8.3+ implementation with Laravel & Symfony support (this package)
+- 🐘 **[php-sitemap](https://github.com/RumenDamyanov/php-sitemap)** - PHP 8.4+ implementation with Laravel & Symfony support (this package)
 - 📘 **[npm-sitemap](https://github.com/RumenDamyanov/npm-sitemap)** - TypeScript/JavaScript implementation for Node.js and frontend frameworks
 - 🔷 **[go-sitemap](https://github.com/RumenDamyanov/go-sitemap)** - Go implementation for high-performance applications
 - 🦀 **[rust-sitemap](https://github.com/RumenDamyanov/rust-sitemap)** - Rust implementation
@@ -30,6 +30,8 @@ Each repository documents its own methods.
 - 🌍 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - Cloudflare visitor country, language, and client headers
 - 🔍 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - Meta tags, structured data, and SEO helpers
 - 👤 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - vCard contact files for PHP applications
+- 🧮 **[php-assign](https://github.com/RumenDamyanov/php-assign)** - linear assignment for rectangular cost tables
+- 🔤 **[php-langid](https://github.com/RumenDamyanov/php-langid)** - language detection for text and files
 
 ---
 
@@ -38,7 +40,7 @@ Each repository documents its own methods.
 - **Framework-agnostic**: Use in Laravel, Symfony, or any PHP project
 - **Multiple formats**: XML, TXT, HTML, Google News, mobile
 - **Rich content**: Supports images, videos, translations, alternates, Google News
-- **Modern PHP**: Type-safe, extensible, and robust (PHP 8.3+)
+- **Modern PHP**: Type-safe, extensible, and robust (PHP 8.4+)
 - **High test coverage**: 100% code coverage, CI/CD ready
 - **Easy integration**: Simple API, drop-in for controllers/routes
 - **Extensible**: Adapters for Laravel, Symfony, and more
@@ -66,7 +68,7 @@ Each repository documents its own methods.
 
 ### Requirements
 
-- **PHP 8.3+** (8.3 remains in security support until 31 Dec 2027; also tested on 8.4 and 8.5)
+- **PHP 8.4+** (tested on 8.4, 8.5, and 8.6; PHP 8.3 stays on the previous release)
 - **Composer**
 
 ### Install via Composer

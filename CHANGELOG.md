@@ -5,7 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.2.0] - 2026-12-07
+
+### Changed
+
+- Require PHP 8.4 or newer. PHP 8.3 stays on the previous release while upstream still ships security fixes, until 31 December 2027.
+- CI tests PHP 8.4, 8.5, and 8.6. Coverage is collected on 8.4.
+- Test with Pest 5 and PHPUnit 13.
 
 ## [1.1.1] - 2026-11-24
 
