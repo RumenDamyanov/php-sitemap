@@ -1,6 +1,6 @@
 <?= '<'.'?'.'xml version="1.0" encoding="UTF-8"?>'."\n" ?>
 <?php if (null != $style) {
-    echo '<'.'?'.'xml-stylesheet href="'.$style.'" type="text/xsl"?>'."\n";
+    echo '<'.'?'.'xml-stylesheet href="'.htmlspecialchars((string) $style, ENT_QUOTES | ENT_XML1, 'UTF-8', false).'" type="text/xsl"?>'."\n";
 }
 
 $escapeXml = static function (mixed $value): string {

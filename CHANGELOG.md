@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.2.0] - 2026-12-07
 
+### Security
+
+- Escape every value written by the XML views, with double-encoding left off. Sitemap index `loc` was stored unchanged, so a query-string `&` made the index not well-formed and markup could become real elements ([GHSA-688q-4ggw-4xcw](https://github.com/RumenDamyanov/php-sitemap/security/advisories/GHSA-688q-4ggw-4xcw)). `freq` and `priority` were printed raw by `ror-rss.php`, `ror-rdf.php`, and `xml.php`. Video fields other than the CDATA title and description, plus image, translation, and alternate URLs, were printed raw by `xml.php`. A value that is already `&amp;` stays single-encoded.
+
 ### Changed
 
 - Require PHP 8.4 or newer. PHP 8.3 stays on the previous release while upstream still ships security fixes, until 31 December 2027.
